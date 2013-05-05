@@ -12,6 +12,8 @@ Volt is a programming language project based on D semantics and syntax. It has a
 * More strict mangling and, possibly, overall object file generation
 * Various minor tweaks that do matter (for example, TypeInfo optimization)
 
+[Some changes in greater details](https://github.com/VoltLang/Volta/wiki/Changes)
+
 ## Team and development process
 
 Volt is currently developed by David Herberth, Bernard Helyer and Jakob Bornecrantz. Currently focus is on getting working self-compiling Volt prototype and minimal simple tool stack used to organize the development.
@@ -22,3 +24,4 @@ Volt is currently developed by David Herberth, Bernard Helyer and Jakob Bornecra
 * Starting point for CI is http://jenkins.dicebot.lv 
 * Compiler front-end is currently written in D but will be ported to Volt as soon as it will become possible.
 * Contribution is,  of course, welcome!
+
