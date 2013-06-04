@@ -7,7 +7,7 @@ Volt maintains D position that safe, reliable memory management with garbage col
 
 ### Allocation hook
 
-Volt already have a per thread local allocator delegate that handles all allocations made from a thread: see here and here. All automatic allocations, of course. It can be supplied from application code without and rt modifications.
+Volt already have a per thread local allocator delegate that handles all allocations made from a thread: see [here](https://github.com/VoltLang/Volta/blob/master/rt/src/object.v#L5) and [here](https://www.google.com/url?q=https%3A%2F%2Fgithub.com%2FVoltLang%2FVolta%2Fblob%2Fmaster%2Frt%2Fsrc%2Fvrt%2Fgc.v%23L30&sa=D&sntz=1&usg=AFQjCNFGwgUp_0kgLVheqGs57yKJhOgRNg). All automatic allocations, of course. It can be supplied from application code without and rt modifications.
 
 ### Syntax sugar
 
