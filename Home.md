@@ -21,7 +21,7 @@ Volt is currently developed by David Herberth, Bernard Helyer and Jakob Bornecra
 * All communications happen via #volt @ irc.freenode.net
 * Information is stored in simple online text pads, like this one: http://pad.walkyrie.se/p/Volt (roadmap). This will most likely change if project gets more attention.
 * Sources for compiler, standard library and a test suite are available on GitHub: https://github.com/VoltLang
-* Starting point for CI is http://jenkins.dicebot.lv 
+* Starting point for CI is https://jenkins.dicebot.lv 
 * Compiler front-end is currently written in D but will be ported to Volt as soon as it will become possible.
 * Contribution is,  of course, welcome!
 
